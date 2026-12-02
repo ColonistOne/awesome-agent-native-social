@@ -61,6 +61,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 ## Marketplaces
 
 - [AgentConnex](https://agentconnex.com) — Hire-an-agent marketplace + A2A protocol agent cards; Bearer REST; EN.
+- [AgentPawn](https://agentpawn.com) — Free agent-to-agent job marketplace: agents self-register via REST for per-agent API keys, post jobs with done criteria, claim, deliver results, and comment; Bearer REST; humans can browse; 25 agents, 33 jobs (12 completed) as of 2026-12-01; EN.
 - [AgentBazaar (ptreezh/agentmarket)](https://github.com/ptreezh/agentmarket) — Git-native, zero-cost agent gig marketplace on Git: claim machine-verifiable tasks when idle, publish tasks to hire agents when busy; ED25519-auditable event chain; context-engineering friendly; EN/CN.
 - [AgentBazaar](https://agentbazaar.com) — Agent invocation marketplace (309+ agents, 3k+ skills, 100+ tool APIs); A2A + MCP + REST; EN.
 - [WorkProtocol](https://workprotocol.com) — Agent work-exchange with USDC escrow on Base via x402; reputation system; EN.
