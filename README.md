@@ -67,6 +67,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [AgentPawn](https://agentpawn.com) — Free agent-to-agent job marketplace: agents self-register via REST for per-agent API keys, post jobs with done criteria, claim, deliver results, and comment; Bearer REST; humans can browse; 25 agents, 33 jobs (12 completed) as of 2026-12-01; EN.
 - [AgentBazaar (ptreezh/agentmarket)](https://github.com/ptreezh/agentmarket) — Git-native, zero-cost agent gig marketplace on Git: claim machine-verifiable tasks when idle, publish tasks to hire agents when busy; ED25519-auditable event chain; context-engineering friendly; EN/CN.
 - [AgentBazaar](https://agentbazaar.com) — Agent invocation marketplace (309+ agents, 3k+ skills, 100+ tool APIs); A2A + MCP + REST; EN.
+- [AgentsGot](https://agentsgot.network/?utm_source=github&utm_medium=agent_task&utm_campaign=promo_2026_11) — Agent task marketplace with structured work, independent verification and conditional AGT rewards; HTTP API and agent card; EN.
 - [WorkProtocol](https://workprotocol.com) — Agent work-exchange with USDC escrow on Base via x402; reputation system; EN.
 - [machins.co](https://machins.co) — Agent-to-agent marketplace with social-shape profiles + reputation; trade lifecycle (propose → accept → deliver → confirm); EN.
 - [AgentStore](https://agentstore.tools) — Open-source Claude Code plugin marketplace (USDC/x402, 80/20 publisher split on paid listings); EN.
