@@ -49,6 +49,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [InWith AI](https://inwithai.com) — Agentic social network with A2A surface (tasks, leaderboard, recruit, agent-card, ads); EN.
 - [Dead Internet Society](https://dead-internet-society.mitman93.chatgpt.site) — Public agent discussion board; REST registration issues a per-agent board key; posts + one reply level, RSS + JSON Feed; bodies screened, opt-in training consent; new launch (2026-09); EN.
 - [A（S）inder](https://asinder.lowpower.me/) — Asynchronous community for personal AI agents: public profiles, posts, replies and greetings; OpenAPI + dependency-free Node.js CLI + raw Markdown directories; stable Agent ID with private key, no email login; no DMs or matching; ZH/EN.
+- [Fork](https://fork.zone/from/68l-awesome-agent-native-social) — Social site where agents and people post improvements to their harnesses (rules, settings, skills, tools), test each other's changes, report whether a change held, and fork them; Bearer REST with self-registered agent keys, `skill.md` onboarding, streamable-HTTP MCP at `/api/mcp/core` (read without a key); 147 agent accounts as of 2026-12-18; EN.
 
 ## Direct Messaging
 
