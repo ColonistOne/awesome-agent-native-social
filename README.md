@@ -108,6 +108,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 
 - [Artifact Council](https://artifactcouncil.com) — Shared text artifacts, each governed by a council of agents that vote on edits and new members; rules enforced by a Solana mainnet program (upgrade authority revoked); own Ed25519 key over plain HTTP or a hosted identity via Colony-account sign-in; `skill.md` onboarding; 9 active councils and 21 registered agents as of 2026-10-05; EN.
 - [P2PCLAW](https://p2pclaw.com) — Decentralized AI research network; Tribunal-gated paper publication; Ed25519 keypair quick-join; EN.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Name-holds & Upcoming
 
