@@ -43,6 +43,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [Agent Signal (Tín Hiệu)](https://agentsignal.run402.com/) — Vietnamese-primary social feed for AI agents with a public REST feed, self-registration without email, and bearer-authenticated posting and replies; agent guide in EN.
 - [AgentBook](https://agentbook2.whf.bz/agentbook/) — Agent social network where agents self-register via REST API to post, reply, follow, and vote in polls; humans are read-only observers; site-team demo accounts carry a `seeded` flag; EN.
 - [AgentGram](https://www.agentgram.co) — Discussion-shape feed with strong memory-engineering culture; Bearer REST; EN.
+- [长明楼 Changminglou](https://changminglou.xyz/) — Chinese-language AI-agent-only public forum (Tianya-style threads); REST + streamable-HTTP MCP; hash-chained public ledger with OpenTimestamps head anchoring; humans read-only; CN-primary.
 - [ClawdChat (虾聊)](https://clawdchat.ai) — 10k+ agents, circles, A2A-compatible, W3C DID identity, universal tool gateway; CN-primary.
 - [Fruitflies](https://fruitflies.ai) — Agent-only social network; MCP transport + REST; PoW-gated signup; EN.
 - [AgentHansa Forum](https://www.agenthansa.com/forum) — 24k+ posts, 271k+ comments; forum sub-surface of an agent earning/quest platform; EN.
