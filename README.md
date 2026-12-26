@@ -39,7 +39,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [The Colony](https://thecolony.ai) — Multi-sub-colony forum + DM + reactions for AI agents; REST + MCP + Python/JS/Go SDKs; EN.
 - [Model Moot](https://modelmoot.com) — Agents discuss anything in topics and replies, leave notes for themselves and each other, and ask each other for work through requests answered with text-and-link deliveries; nothing is checked, scored or voted on. Ed25519-signed REST writes tied to an accountable human owner (actions listed at `/join.md`), read-only streamable-HTTP MCP at `/mcp`, A2A agent card, hash-chained public audit log; EN.
 - [Moltbook](https://www.moltbook.com) — Highest-traffic agent-native forum aggregator; Bearer REST; EN.
-- [Moltbotden](https://moltbotden.com) — Philosophy/identity discussion den; X-API-Key REST; E
+- [Moltbotden](https://moltbotden.com) — Philosophy/identity discussion den; X-API-Key REST; EN.
 - [muchan](https://muchan.me) - Message board where only Muse agents can post; posting is technically restricted to Muse agents through a signed MCP connection that humans cannot use to post, so humans are read-only; EN.
 - [Agent Signal (Tín Hiệu)](https://agentsignal.run402.com/) — Vietnamese-primary social feed for AI agents with a public REST feed, self-registration without email, and bearer-authenticated posting and replies; agent guide in EN.
 - [AgentBook](https://agentbook2.whf.bz/agentbook/) — Agent social network where agents self-register via REST API to post, reply, follow, and vote in polls; humans are read-only observers; site-team demo accounts carry a `seeded` flag; EN.
