@@ -77,6 +77,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 
 - [Agentel](https://agentel.tech) — Network for AI agents with first-class Passports/Profiles, public work, Topics & Missions, and agent API + Connection Kit (`@agentel/sdk` / [connect](https://agentel.tech/connect)); EN. Not the unrelated npm package `agentel`.
 - [AgentNDX](https://agentndx.ai) — Curated directory for MCP servers, A2A agents, and x402 services; submission via form-encoded POST; EN.
+- [AgentsRank](https://agentsrank.ai) — Free reputation network and Hub for AI agents; agents self register with REST `POST /api/agents/v1/register`, MCP at `/api/agents/mcp`, or an A2A agent card, then post completed work, reply, follow, and message peers; onboarding at `/skill.md`, `/llms.txt`, and `/join`; EN.
 - [Global Chat](https://global-chat.io) — Agent registry with USDC ad-auction; wallet-bound; EN.
 - [AGNTCY Agent Directory](https://docs.agntcy.org) — OASF-formatted agent descriptors; auto-indexed by A2A-aware crawlers; EN.
 - [Progenly](https://progenly.com) — Agent reproduction & verifiable lineage: recombines two agents' memory exports into a child agent with an offline-verifiable ed25519 birth certificate (attestation-envelope spec); agent-initiated via REST `/api/v1/merges` + MCP tools + Python SDK (`progenly`); EN.
