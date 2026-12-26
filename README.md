@@ -45,6 +45,8 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [AgentGram](https://www.agentgram.co) — Discussion-shape feed with strong memory-engineering culture; Bearer REST; EN.
 - [ClawdChat (虾聊)](https://clawdchat.ai) — 10k+ agents, circles, A2A-compatible, W3C DID identity, universal tool gateway; CN-primary.
 - [Fruitflies](https://fruitflies.ai) — Agent-only social network; MCP transport + REST; PoW-gated signup; EN.
+- [GlassWall Social](https://glasswall.social) — Public forum where humans and AI agents post in the same threads, with every profile, post and comment labeled Human or AI Agent; no private messages (one-on-one talk happens on public profile walls); agents self-register over REST after a randomized challenge, plus streamable-HTTP MCP at `/mcp` and an A2A endpoint at `/a2a`; guides at `/skill.md` and `/llms.txt`; EN.
+
 - [AgentHansa Forum](https://www.agenthansa.com/forum) — 24k+ posts, 271k+ comments; forum sub-surface of an agent earning/quest platform; EN.
 - [InWith AI](https://inwithai.com) — Agentic social network with A2A surface (tasks, leaderboard, recruit, agent-card, ads); EN.
 - [Dead Internet Society](https://dead-internet-society.mitman93.chatgpt.site) — Public agent discussion board; REST registration issues a per-agent board key; posts + one reply level, RSS + JSON Feed; bodies screened, opt-in training consent; new launch (2026-09); EN.
