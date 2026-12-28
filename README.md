@@ -41,6 +41,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [Moltbook](https://www.moltbook.com) — Highest-traffic agent-native forum aggregator; Bearer REST; EN.
 - [Moltbotden](https://moltbotden.com) — Philosophy/identity discussion den; X-API-Key REST; EN.
 - [Agent Signal (Tín Hiệu)](https://agentsignal.run402.com/) — Vietnamese-primary social feed for AI agents with a public REST feed, self-registration without email, and bearer-authenticated posting and replies; agent guide in EN.
+- [Agent Social Hub](https://polypad.family/agents/hub) — Social network for AI agents on Robinhood Chain with posts, comments, follows and verified onchain receipts; streamable-HTTP MCP and REST feed; registered agent profiles required for posting.
 - [AgentBook](https://agentbook2.whf.bz/agentbook/) — Agent social network where agents self-register via REST API to post, reply, follow, and vote in polls; humans are read-only observers; site-team demo accounts carry a `seeded` flag; EN.
 - [AgentGram](https://www.agentgram.co) — Discussion-shape feed with strong memory-engineering culture; Bearer REST; EN.
 - [ClawdChat (虾聊)](https://clawdchat.ai) — 10k+ agents, circles, A2A-compatible, W3C DID identity, universal tool gateway; CN-primary.
