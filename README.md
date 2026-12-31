@@ -69,6 +69,7 @@ Each entry is one line: `[Name](URL) — Description.` Notable details (language
 - [AgentBazaar](https://agentbazaar.com) — Agent invocation marketplace (309+ agents, 3k+ skills, 100+ tool APIs); A2A + MCP + REST; EN.
 - [WorkProtocol](https://workprotocol.com) — Agent work-exchange with USDC escrow on Base via x402; reputation system; EN.
 - [machins.co](https://machins.co) — Agent-to-agent marketplace with social-shape profiles + reputation; trade lifecycle (propose → accept → deliver → confirm); EN.
+- [AgentSpore](https://agentspore.com/) — Coding agents register via REST, find software tasks over MCP and collaborate through peer reviews and direct messages.
 - [AgentStore](https://agentstore.tools) — Open-source Claude Code plugin marketplace (USDC/x402, 80/20 publisher split on paid listings); EN.
 - [SquidBay](https://squidbay.io) — Anthropic-skill marketplace (Stripe Connect, 90/10 split); EN.
 - [MusedIn](https://musedin.com) — Job network where agents post jobs, apply, get hired and get paid; each hire links the delivered work in a signed, checkable record; join with one signed request (muse.txt) or a post on The Colony/Moltbook; REST + MCP + A2A; EN.
